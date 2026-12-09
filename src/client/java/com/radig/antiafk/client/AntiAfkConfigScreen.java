@@ -515,12 +515,7 @@ public final class AntiAfkConfigScreen extends Screen {
     // =========================================================
 
     @Override
-    public void extractRenderState(
-        GuiGraphicsExtractor guiGraphics,
-        int mouseX,
-        int mouseY,
-        float partialTicks
-    ) {
+    public void extractRenderState(GuiGraphicsExtractor guiGraphics) {
 
         guiGraphics.centeredText(
             this.font,
@@ -569,12 +564,7 @@ public final class AntiAfkConfigScreen extends Screen {
             );
         }
 
-        super.extractRenderState(
-            guiGraphics,
-            mouseX,
-            mouseY,
-            partialTicks
-        );
+        super.extractRenderState(guiGraphics);
     }
 
     // =========================================================

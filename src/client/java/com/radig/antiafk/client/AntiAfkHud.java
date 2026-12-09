@@ -14,7 +14,7 @@ public final class AntiAfkHud {
 
     public static void init() {
         HudElementRegistry.attachElementBefore(VanillaHudElements.CHAT, HUD_LAYER,
-                (graphics, deltaTracker) -> {
+                graphics -> {
                     if (!AntiAfkClient.isEnabled()) return;
                     Minecraft minecraft = Minecraft.getInstance();
                     if (minecraft.player == null) return;

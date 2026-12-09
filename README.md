@@ -1,6 +1,6 @@
-# Radig Anti-AFK — Fabric 26.3 (port en pruebas)
+# Radig Anti-AFK — Fabric 26.4
 
-Edición Fabric **cliente** de Radig Anti-AFK para Minecraft Java **26.3**, Java **25**, Fabric Loader **0.19.5+** y **Fabric API**.
+Edición Fabric **cliente** de Radig Anti-AFK para Minecraft Java **26.4**, Java **25**, Fabric Loader **0.20.1+** y **Fabric API 0.169.2+26.4**.
 
 ## Funciones
 - Acciones anti-AFK aleatorias: agacharse, saltar, caminar y girar suavemente.
@@ -24,15 +24,15 @@ En una instalación de **JDK 25**, abrir este directorio en VS Code y ejecutar:
 .\gradlew.bat runClient
 ```
 
-El archivo de distribución esperado está en `build/libs/radigantiafk-fabric-mc26.3-1.0.0.jar`.
+El archivo de distribución esperado está en `build/libs/radigantiafk-fabric-mc26.4-1.0.0.jar`.
 
-**Advertencia:** este port aún requiere compilarse y probarse localmente antes de publicarse.
+Validación local: `clean build` correcto; Minecraft 26.4 inició, cargó el mundo de prueba y permitió abrir y cerrar las dos páginas de ajustes con F8. F9 activó Anti-AFK y mostró su HUD. El perfil local de prueba conservaba una asignación antigua F7; al restablecerla, el F8 predeterminado funcionó.
 
 ## Notas
 - No requiere instalarse en el servidor; solo se usa del lado cliente.
 - Algunos servidores no permiten herramientas anti-AFK. Consulta sus reglas.
 - Este mod no garantiza evitar el sistema AFK de todos los servidores.
-- Mantener la rama Forge existente intacta; trabajar exclusivamente en `fabric-26.3`.
+- La rama Forge existente permanece intacta; esta rama contiene el port Fabric.
 - El ID `radigantiafk` se mantiene igual, pero los JAR de Forge y Fabric **no deben instalarse juntos**.
 
 ## Licencia
