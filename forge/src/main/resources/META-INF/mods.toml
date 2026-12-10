@@ -1,0 +1,26 @@
+modLoader="javafml"
+loaderVersion="[67,)"
+license="All-Rights-Reserved"
+clientSideOnly=true
+
+[[mods]]
+modId="radigantiafk"
+version="${version}"
+displayName="Radig Anti-AFK"
+logoFile="assets/radigantiafk/icon.png"
+authors="Radig"
+description='''Acciones anti-AFK configurables del lado cliente: caminar, saltar, agacharse, girar y mostrar el estado en HUD.'''
+
+[[dependencies.radigantiafk]]
+modId="forge"
+mandatory=true
+versionRange="[67.0.0,)"
+ordering="NONE"
+side="CLIENT"
+
+[[dependencies.radigantiafk]]
+modId="minecraft"
+mandatory=true
+versionRange="[26.4,26.5)"
+ordering="NONE"
+side="CLIENT"
